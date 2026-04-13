@@ -1,0 +1,201 @@
+
+// 5 Users List
+### User 1 - Admin
+POST http://localhost:3000/api/v1/users
+Content-Type: application/json
+
+{
+  "name": {
+    "first": "Omri",
+    "last": "Digmi"
+  },
+  "address": {
+    "street": "Herzl",
+    "city": "Tel Aviv",
+    "country": "Israel",
+    "state": "Israel",
+    "houseNumber": 12,
+    "zip": "6100001"
+  },
+  "image": {
+    "alt": "user-profile",
+    "url": "https://picsum.photos/200/301"
+  },
+  "phone": "0521111111",
+  "email": "omri@admin.com",
+  "isBusiness": true,
+  "password": "Aa123456!"
+}
+
+### User 2
+POST http://localhost:3000/api/v1/users
+Content-Type: application/json
+
+{
+  "name": {
+    "first": "Noa",
+    "last": "Levi"
+  },
+  "address": {
+    "street": "Ben Gurion",
+    "city": "Haifa",
+    "country": "Israel",
+    "state": "Israel",
+    "houseNumber": 5,
+    "zip": "3500000"
+  },
+  "image": {
+    "alt": "user-profile",
+    "url": "https://picsum.photos/200/302"
+  },
+  "phone": "0522222222",
+  "email": "noa2@test.com",
+  "isBusiness": true,
+  "password": "Aa123456!"
+}
+
+### User 3
+POST http://localhost:3000/api/v1/users
+Content-Type: application/json
+
+{
+  "name": {
+    "first": "Yossi",
+    "last": "Mizrahi"
+  },
+  "address": {
+    "street": "Jabotinsky",
+    "city": "Petah Tikva",
+    "country": "Israel",
+    "state": "Israel",
+    "houseNumber": 20,
+    "zip": "4950000"
+  },
+  "image": {
+    "alt": "user-profile",
+    "url": "https://picsum.photos/200/303"
+  },
+  "phone": "0523333333",
+  "email": "yossi3@test.com",
+  "isBusiness": false,
+  "password": "Aa123456!"
+}
+
+### User 4
+POST http://localhost:3000/api/v1/users
+Content-Type: application/json
+
+{
+  "name": {
+    "first": "Shira",
+    "last": "David"
+  },
+  "address": {
+    "street": "Weizmann",
+    "city": "Rishon Lezion",
+    "country": "Israel",
+    "state": "Israel",
+    "houseNumber": 8,
+    "zip": "7500000"
+  },
+  "image": {
+    "alt": "user-profile",
+    "url": "https://picsum.photos/200/304"
+  },
+  "phone": "0524444444",
+  "email": "shira4@test.com",
+  "isBusiness": true,
+  "password": "Aa123456!"
+}
+
+### User 5
+POST http://localhost:3000/api/v1/users
+Content-Type: application/json
+
+{
+  "name": {
+    "first": "Eyal",
+    "last": "Katz"
+  },
+  "address": {
+    "street": "Rothschild",
+    "city": "Tel Aviv",
+    "country": "Israel",
+    "state": "Israel",
+    "houseNumber": 15,
+    "zip": "6688000"
+  },
+  "image": {
+    "alt": "user-profile",
+    "url": "https://picsum.photos/200/305"
+  },
+  "phone": "0525555555",
+  "email": "eyal5@test.com",
+  "isBusiness": false,
+  "password": "Aa123456!"
+}
+
+### Admin Login
+POST http://localhost:3000/api/v1/users/login
+Content-Type: application/json
+
+{
+    "email": "omri@admin.com",
+    "password": "Aa123456!"
+}
+
+
+### Login user
+POST http://localhost:3000/api/v1/users/login
+Content-Type: application/json
+
+{
+    "email": "eyal5@test.com",
+    "password": "Aa123456!"
+}
+
+### WRONG PASSWORD LOGIN ATTEMPT
+POST http://localhost:3000/api/v1/users/login
+Content-Type: application/json
+
+{
+    "email": "shira4@test.com",
+    "password": "WrongPassword!"
+}
+
+### Get All Users
+GET http://localhost:3000/api/v1/users
+Authorization: bearer eyJhbGciOiJIUzI1NiJ9.eyJlbWFpbCI6Im9tcmlAYWRtaW4uY29tIiwiaXNBZG1pbiI6dHJ1ZSwiaWF0IjoxNzc2MDgxNjc0LCJleHAiOjE3NzYwODg4NzR9.vdT1hNAyH79qaaojgX1_zWYTCqWpjQBPY4b7z8xupw4
+
+### Get Specific User
+GET http://localhost:3000/api/v1/users/69dcd99636f3d8a523bf61ad
+Authorization: bearer eyJhbGciOiJIUzI1NiJ9.eyJlbWFpbCI6Im9tcmlAYWRtaW4uY29tIiwiaXNBZG1pbiI6dHJ1ZSwiaWF0IjoxNzc2MDgxNjc0LCJleHAiOjE3NzYwODg4NzR9.vdT1hNAyH79qaaojgX1_zWYTCqWpjQBPY4b7z8xupw4
+
+
+### Update Specific User
+PUT http://localhost:3000/api/v1/users/69dcdabc36f3d8a523bf61cc
+Authorization: bearer eyJhbGciOiJIUzI1NiJ9.eyJlbWFpbCI6Im9tcmlAYWRtaW4uY29tIiwiaXNBZG1pbiI6dHJ1ZSwiaWF0IjoxNzc2MDgxNjc0LCJleHAiOjE3NzYwODg4NzR9.vdT1hNAyH79qaaojgX1_zWYTCqWpjQBPY4b7z8xupw4
+
+Content-Type: application/json
+
+{
+    "name":{
+        "first": "Omri",
+        "middle": "Digmi",
+        "last": "Test"
+    }
+}
+
+### Delete Specific User
+DELETE http://localhost:3000/api/v1/users/69dcd95736f3d8a523bf6180
+Authorization: bearer eyJhbGciOiJIUzI1NiJ9.eyJlbWFpbCI6ImRhbmllbDFAdGVzdC5jb20iLCJpc0FkbWluIjpmYWxzZSwiaWF0IjoxNzc2MDgxNDI2LCJleHAiOjE3NzYwODg2MjZ9.BOcAQtYlYZjiKZpfJpU1n39j9UB6A8Mf6_UE77U0ZWI
+
+
+### Change isBusiness (PATCH) --- Must be owner or admin!
+PATCH http://localhost:3000/api/v1/users/69dcdabc36f3d8a523bf61cc/isBusiness
+Authorization: bearer eyJhbGciOiJIUzI1NiJ9.eyJlbWFpbCI6Im9tcmlAYWRtaW4uY29tIiwiaXNBZG1pbiI6dHJ1ZSwiaWF0IjoxNzc2MDgxNjc0LCJleHAiOjE3NzYwODg4NzR9.vdT1hNAyH79qaaojgX1_zWYTCqWpjQBPY4b7z8xupw4
+Content-Type: application/json
+
+{
+    "isBusiness": false
+}

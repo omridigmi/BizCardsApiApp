@@ -1,0 +1,82 @@
+### =========================
+### GET ALL CARDS
+### =========================
+GET http://localhost:3000/api/v1/cards
+
+
+### =========================
+### CREATE CARD (BUSINESS USER)
+### =========================
+POST http://localhost:3000/api/v1/cards
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJlbWFpbCI6Im9tcmlAYWRtaW4uY29tIiwiaXNBZG1pbiI6dHJ1ZSwiaWF0IjoxNzc2MTEyMTEyLCJleHAiOjE3NzYxMTkzMTJ9.g76SNoocVML209y9E_fmmwkDhH8BeuVqTNFGx9gRTxI
+Content-Type: application/json
+
+{
+  "title": "Eyal Katz - Web Developer",
+  "subtitle": "Full Stack Developer",
+  "description": "Passionate developer specializing in MERN stack applications and scalable web systems.",
+  "web": "https://eyalkatz.dev",
+  "address": {
+    "street": "Rothschild Blvd",
+    "city": "Tel Aviv",
+    "country": "Israel",
+    "state": "Israel",
+    "houseNumber": 15,
+    "zip": "6688000"
+  },
+  "image": {
+    "alt": "Eyal Katz profile card",
+    "url": "https://picsum.photos/200/305"
+  },
+  "phone": "0525555555",
+  "email": "eyal5@test.com"
+}
+
+### =========================
+### GET MY CARDS
+### =========================
+GET http://localhost:3000/api/v1/cards/my-cards
+Authorization: Bearer YOUR_TOKEN_HERE
+
+
+### =========================
+### GET CARD BY ID
+### =========================
+GET http://localhost:3000/api/v1/cards/CARD_ID_HERE
+
+
+### =========================
+### UPDATE CARD (OWNER ONLY)
+### =========================
+PUT http://localhost:3000/api/v1/cards/CARD_ID_HERE
+Authorization: Bearer YOUR_TOKEN_HERE
+Content-Type: application/json
+
+{
+  "title": "updated title",
+  "subtitle": "updated subtitle"
+}
+
+
+### =========================
+### LIKE / UNLIKE CARD
+### =========================
+PATCH http://localhost:3000/api/v1/cards/69dd51f9810ad877c92d6636/like
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJlbWFpbCI6Im9tcmlAYWRtaW4uY29tIiwiaXNBZG1pbiI6dHJ1ZSwiaWF0IjoxNzc2MTEzNDI4LCJleHAiOjE3NzYxMjA2Mjh9.BTCc_T481aWempa7SO5VL1mrqrE1vbzsJGRiLQsQ7LU
+### =========================
+### DELETE CARD (OWNER OR ADMIN)
+### =========================
+DELETE http://localhost:3000/api/v1/cards/CARD_ID_HERE
+Authorization: Bearer YOUR_TOKEN_HERE
+
+
+### =========================
+### ADMIN - UPDATE BIZ NUMBER
+### =========================
+PATCH http://localhost:3000/api/v1/cards/69dd51f9810ad877c92d6636/biz-number
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJlbWFpbCI6ImV5YWw1QHRlc3QuY29tIiwiaXNBZG1pbiI6ZmFsc2UsImlhdCI6MTc3NjExMzAxOCwiZXhwIjoxNzc2MTIwMjE4fQ.avXoOVjiouEkPeTJq5wzqV-TpxK3gZCtG4NnYfGtfK4
+Content-Type: application/json
+
+{
+    "bizNumber": 654321
+}
