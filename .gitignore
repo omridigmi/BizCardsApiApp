@@ -1,6 +1,31 @@
+# Dependencies
 node_modules/
+
+# Environment variables
 .env
 .env.*
+!.env.example
+
+# Build outputs
 dist/
 build/
+out/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# OS files
 .DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Coverage / tests
+coverage/
+
+# Optional cache
+.cache/
