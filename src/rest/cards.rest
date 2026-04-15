@@ -8,7 +8,7 @@ GET http://localhost:3000/api/v1/cards
 ### CREATE CARD (BUSINESS USER)
 ### =========================
 POST http://localhost:3000/api/v1/cards
-Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJlbWFpbCI6Im9tcmlAYWRtaW4uY29tIiwiaXNBZG1pbiI6dHJ1ZSwiaWF0IjoxNzc2MTEyMTEyLCJleHAiOjE3NzYxMTkzMTJ9.g76SNoocVML209y9E_fmmwkDhH8BeuVqTNFGx9gRTxI
+Authorization: Bearer YOUR_TOKEN_HERE
 Content-Type: application/json
 
 {
@@ -62,7 +62,7 @@ Content-Type: application/json
 ### LIKE / UNLIKE CARD
 ### =========================
 PATCH http://localhost:3000/api/v1/cards/69dd51f9810ad877c92d6636/like
-Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJlbWFpbCI6Im9tcmlAYWRtaW4uY29tIiwiaXNBZG1pbiI6dHJ1ZSwiaWF0IjoxNzc2MTEzNDI4LCJleHAiOjE3NzYxMjA2Mjh9.BTCc_T481aWempa7SO5VL1mrqrE1vbzsJGRiLQsQ7LU
+Authorization: Bearer YOUR_TOKEN_HERE
 ### =========================
 ### DELETE CARD (OWNER OR ADMIN)
 ### =========================
@@ -74,7 +74,7 @@ Authorization: Bearer YOUR_TOKEN_HERE
 ### ADMIN - UPDATE BIZ NUMBER
 ### =========================
 PATCH http://localhost:3000/api/v1/cards/69dd51f9810ad877c92d6636/biz-number
-Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJlbWFpbCI6ImV5YWw1QHRlc3QuY29tIiwiaXNBZG1pbiI6ZmFsc2UsImlhdCI6MTc3NjExMzAxOCwiZXhwIjoxNzc2MTIwMjE4fQ.avXoOVjiouEkPeTJq5wzqV-TpxK3gZCtG4NnYfGtfK4
+Authorization: Bearer YOUR_TOKEN_HERE
 Content-Type: application/json
 
 {

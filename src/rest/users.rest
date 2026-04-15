@@ -165,17 +165,15 @@ Content-Type: application/json
 
 ### Get All Users
 GET http://localhost:3000/api/v1/users
-Authorization: bearer eyJhbGciOiJIUzI1NiJ9.eyJlbWFpbCI6Im9tcmlAYWRtaW4uY29tIiwiaXNBZG1pbiI6dHJ1ZSwiaWF0IjoxNzc2MDgxNjc0LCJleHAiOjE3NzYwODg4NzR9.vdT1hNAyH79qaaojgX1_zWYTCqWpjQBPY4b7z8xupw4
+Authorization: Bearer YOUR_TOKEN_HERE
 
 ### Get Specific User
 GET http://localhost:3000/api/v1/users/69dcd99636f3d8a523bf61ad
-Authorization: bearer eyJhbGciOiJIUzI1NiJ9.eyJlbWFpbCI6Im9tcmlAYWRtaW4uY29tIiwiaXNBZG1pbiI6dHJ1ZSwiaWF0IjoxNzc2MDgxNjc0LCJleHAiOjE3NzYwODg4NzR9.vdT1hNAyH79qaaojgX1_zWYTCqWpjQBPY4b7z8xupw4
-
+Authorization: Bearer YOUR_TOKEN_HERE
 
 ### Update Specific User
 PUT http://localhost:3000/api/v1/users/69dcdabc36f3d8a523bf61cc
-Authorization: bearer eyJhbGciOiJIUzI1NiJ9.eyJlbWFpbCI6Im9tcmlAYWRtaW4uY29tIiwiaXNBZG1pbiI6dHJ1ZSwiaWF0IjoxNzc2MDgxNjc0LCJleHAiOjE3NzYwODg4NzR9.vdT1hNAyH79qaaojgX1_zWYTCqWpjQBPY4b7z8xupw4
-
+Authorization: Bearer YOUR_TOKEN_HERE
 Content-Type: application/json
 
 {
@@ -188,12 +186,12 @@ Content-Type: application/json
 
 ### Delete Specific User
 DELETE http://localhost:3000/api/v1/users/69dcd95736f3d8a523bf6180
-Authorization: bearer eyJhbGciOiJIUzI1NiJ9.eyJlbWFpbCI6ImRhbmllbDFAdGVzdC5jb20iLCJpc0FkbWluIjpmYWxzZSwiaWF0IjoxNzc2MDgxNDI2LCJleHAiOjE3NzYwODg2MjZ9.BOcAQtYlYZjiKZpfJpU1n39j9UB6A8Mf6_UE77U0ZWI
+Authorization: Bearer YOUR_TOKEN_HERE
 
 
 ### Change isBusiness (PATCH) --- Must be owner or admin!
 PATCH http://localhost:3000/api/v1/users/69dcdabc36f3d8a523bf61cc/isBusiness
-Authorization: bearer eyJhbGciOiJIUzI1NiJ9.eyJlbWFpbCI6Im9tcmlAYWRtaW4uY29tIiwiaXNBZG1pbiI6dHJ1ZSwiaWF0IjoxNzc2MDgxNjc0LCJleHAiOjE3NzYwODg4NzR9.vdT1hNAyH79qaaojgX1_zWYTCqWpjQBPY4b7z8xupw4
+Authorization: Bearer YOUR_TOKEN_HERE
 Content-Type: application/json
 
 {
